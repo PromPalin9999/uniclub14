@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: uniclub14
+  datasource:
+    url: jdbc:mysql://localhost:3307/uniclub?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Ho_Chi_Minh
+    username: root
+    password: admin123s
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+jwt:
+  key: cZbStXdPQNYAAi+KfVFSi8Tvtljn010CaQt0Hc3HdYQ=
+
+file:
+  path: D:/Desktop/java_project/upload
